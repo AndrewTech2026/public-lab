@@ -23,6 +23,7 @@ Parallel track (private): keep hardening the real agent stack every week; publis
 - **2026-11-21** — [`notes/empty-state-zero-is-not-done.md`](notes/empty-state-zero-is-not-done.md) (zero activity ≠ “all mastered”).
 - **2026-11-25** — [`notes/preview-capability-is-not-container.md`](notes/preview-capability-is-not-container.md) (preview APIs ≠ container shipping).
 - **2026-11-29** — [`notes/privacy-gate-stops-the-agent.md`](notes/privacy-gate-stops-the-agent.md) (phone-last-4 / OTP → human handoff).
+- **2026-11-30** — [`notes/sell-the-setup-not-the-repo.md`](notes/sell-the-setup-not-the-repo.md) (arbitrage GitHub by packaging, not flipping zips).
 
 ## Cadence
 
