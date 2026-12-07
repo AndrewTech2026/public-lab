@@ -25,6 +25,7 @@ After that: twice a week is enough. Do not farm empty commits.
 - 2026-11-25 — preview capability ≠ container capability (`notes/preview-capability-is-not-container.md`)
 - 2026-11-29 — privacy gate stops the agent (`notes/privacy-gate-stops-the-agent.md`)
 - 2026-11-30 — sell the setup, not the repo (`notes/sell-the-setup-not-the-repo.md`)
+- 2026-12-08 — syntax support ≠ layout support (`notes/syntax-support-is-not-layout-support.md`)
 
 ## After 2026-10-31
 
@@ -39,4 +40,7 @@ Two public commits a week (for example Tuesday and Friday). Same rule: one priva
 | **2026-11-25** ✓ shipped | 「养 github」 | Note: preview capability ≠ container capability |
 | **2026-11-28** ✓ shipped 11-29 | 「养 github」 | Note: privacy gate stops the agent |
 | **2026-11-30** ✓ shipped | 「养 github」 | Note: sell the setup, not the repo (bonus) |
-| **2026-12-02** | 「养 github」 | Next twice-weekly public commit |
+| **2026-12-02** ✓ shipped 12-08 | 「养 github」 | Note: syntax support ≠ layout support (Flex gap / inset / Chrome 61) |
+| **2026-12-05** ✓ shipped 12-08 | 「养 github」 | (same commit — catch-up; one real lesson, not two empty commits) |
+| **2026-12-09** | 「养 github」 | Next twice-weekly public commit |
+| **2026-12-12** | 「养 github」 | Next twice-weekly public commit |
