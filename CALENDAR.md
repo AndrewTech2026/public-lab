@@ -25,6 +25,7 @@ Parallel track (private): keep hardening the real agent stack every week; publis
 - **2026-11-29** — [`notes/privacy-gate-stops-the-agent.md`](notes/privacy-gate-stops-the-agent.md) (phone-last-4 / OTP → human handoff).
 - **2026-11-30** — [`notes/sell-the-setup-not-the-repo.md`](notes/sell-the-setup-not-the-repo.md) (arbitrage GitHub by packaging, not flipping zips).
 - **2026-12-08** — [`notes/syntax-support-is-not-layout-support.md`](notes/syntax-support-is-not-layout-support.md) (CSS.supports / modern Chrome ≠ Flex gap on WebView 61).
+- **2026-12-09** — [`notes/ship-a-tool-your-family-opens.md`](notes/ship-a-tool-your-family-opens.md) (family toy lottery on Pages; draw → log → review).
 
 ## Cadence
 

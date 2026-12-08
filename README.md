@@ -30,6 +30,7 @@ See [`CALENDAR.md`](CALENDAR.md) for the 4-week plan and [`NEXT.md`](NEXT.md) fo
 | [`notes/privacy-gate-stops-the-agent.md`](notes/privacy-gate-stops-the-agent.md) | Privacy gate: stop and ask the human |
 | [`notes/sell-the-setup-not-the-repo.md`](notes/sell-the-setup-not-the-repo.md) | Sell the setup, not the repo |
 | [`notes/syntax-support-is-not-layout-support.md`](notes/syntax-support-is-not-layout-support.md) | Syntax support ≠ layout support (Flex gap) |
+| [`notes/ship-a-tool-your-family-opens.md`](notes/ship-a-tool-your-family-opens.md) | Ship a tool your family opens |
 | [`checklists/agent-hardening.md`](checklists/agent-hardening.md) | Pre-flight before an agent touches money or production |
 | sibling: [`agent-ops`](https://github.com/AndrewTech2026/agent-ops) | Runnable CLI: cron inventory + heartbeat + armed flag |
 
@@ -41,4 +42,4 @@ See [`CALENDAR.md`](CALENDAR.md) for the 4-week plan and [`NEXT.md`](NEXT.md) fo
 
 ## Status
 
-Seeded 2026-10-19. Twice-a-week cadence after 2026-10-31; latest public lesson 2026-12-08.
+Seeded 2026-10-19. Twice-a-week cadence after 2026-10-31; latest public lesson 2026-12-09.
